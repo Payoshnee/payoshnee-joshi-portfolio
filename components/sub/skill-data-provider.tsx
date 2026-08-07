@@ -42,10 +42,12 @@ const skillIconKeys: Record<string, IconKey> = {
   git: "git",
   "github actions": "github",
   javascript: "javascript",
+  keras: "keras",
   opencv: "opencv",
   python: "python",
   pytorch: "pytorch",
   react: "react",
+  "scikit-learn": "scikitlearn",
   tensorflow: "tensorflow",
   typescript: "typescript",
 };
