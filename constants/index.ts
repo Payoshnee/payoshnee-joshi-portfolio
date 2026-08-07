@@ -1,6 +1,6 @@
 export const PORTFOLIO_OWNER = {
   name: "Payoshnee Joshi",
-  role: "Cloud and AI/ML Engineer",
+  role: "Machine Learning Engineer",
   location: "India",
 };
 
@@ -16,7 +16,7 @@ export const NAV_LINKS = [
 ] as const;
 
 export const LINKS = {
-  github: "https://github.com/payoshnee-joshi",
-  linkedin: "https://www.linkedin.com/in/payoshnee-joshi",
-  leetcode: "https://leetcode.com/u/payoshnee-joshi",
+  github: "https://github.com/Payoshnee",
+  linkedin: "https://www.linkedin.com/in/payoshneejoshi",
+  leetcode: "https://leetcode.com",
 };

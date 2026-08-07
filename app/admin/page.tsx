@@ -19,16 +19,23 @@ const tabs = [
 const levels = ["Beginner", "Intermediate", "Pro", "Expert"] as const;
 const iconOptions = [
   "aws",
+  "cpp",
   "css",
+  "fastapi",
   "firebase",
+  "git",
   "github",
   "javascript",
   "leetcode",
   "linkedin",
   "nextjs",
   "nodejs",
+  "opencv",
+  "python",
+  "pytorch",
   "react",
   "reactQuery",
+  "tensorflow",
   "typescript",
   "vite",
 ] as const;

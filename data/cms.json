@@ -1,16 +1,18 @@
 {
   "seo": {
-    "title": "Payoshnee Joshi | Cloud and AI/ML Engineer",
-    "description": "Portfolio of Payoshnee Joshi, a Cloud and AI/ML Engineer building reliable cloud systems, intelligent applications, and production-ready machine learning solutions.",
+    "title": "Payoshnee Joshi | Machine Learning Engineer",
+    "description": "Portfolio of Payoshnee Joshi, a Machine Learning Engineer specializing in LLM applications, AWS cloud deployment, RAG systems, computer vision, and automation.",
     "keywords": [
       "Payoshnee Joshi",
-      "Cloud Engineer",
-      "AI Engineer",
-      "ML Engineer",
+      "Machine Learning Engineer",
+      "LLM Engineer",
       "AWS",
-      "Next.js portfolio",
-      "Machine Learning",
-      "Software Engineer"
+      "RAG",
+      "FastAPI",
+      "React",
+      "Computer Vision",
+      "EfficientNetB0",
+      "GitHub Actions"
     ],
     "favicon": "/favicon.ico",
     "image": "/projects/project-1.png",
@@ -53,171 +55,142 @@
       "enabled": true
     },
     {
+      "id": "education",
+      "title": "Education",
+      "enabled": true
+    },
+    {
+      "id": "publications",
+      "title": "Publications",
+      "enabled": true
+    },
+    {
       "id": "contact",
       "title": "Contact",
       "enabled": true
     }
   ],
   "hero": {
-    "badge": "Cloud and AI/ML Portfolio",
+    "badge": "Machine Learning Engineer Portfolio",
     "titlePrefix": "Hi my name is",
     "titleHighlight": "Payoshnee Joshi",
-    "subtitle": "Cloud and AI/ML Engineer.",
+    "subtitle": "Machine Learning Engineer building LLM apps, AWS-backed systems, RAG assistants, and computer vision solutions.",
     "cta": {
-      "label": "Know more about me",
-      "href": "#blogs"
+      "label": "View my projects",
+      "href": "#projects"
     },
     "icons": [
       {
-        "name": "React",
-        "icon": "react",
-        "left": "14%",
+        "name": "Python",
+        "icon": "python",
+        "left": "12%",
         "delay": 0
-      },
-      {
-        "name": "JavaScript",
-        "icon": "javascript",
-        "left": "48%",
-        "delay": 0.35
-      },
-      {
-        "name": "Firebase",
-        "icon": "firebase",
-        "left": "30%",
-        "delay": 0.7
-      },
-      {
-        "name": "Node.js",
-        "icon": "nodejs",
-        "left": "56%",
-        "delay": 1.05
-      },
-      {
-        "name": "Next.js",
-        "icon": "nextjs",
-        "left": "68%",
-        "delay": 1.4
       },
       {
         "name": "AWS",
         "icon": "aws",
-        "left": "76%",
-        "delay": 1.75
+        "left": "72%",
+        "delay": 0.35
+      },
+      {
+        "name": "React",
+        "icon": "react",
+        "left": "24%",
+        "delay": 0.7
       },
       {
         "name": "TypeScript",
         "icon": "typescript",
-        "left": "40%",
-        "delay": 2.1
+        "left": "44%",
+        "delay": 1.05
       },
       {
         "name": "GitHub",
         "icon": "github",
-        "left": "52%",
-        "delay": 2.45
+        "left": "58%",
+        "delay": 1.4
       },
       {
-        "name": "CSS",
-        "icon": "css",
-        "left": "9%",
-        "delay": 2.8
-      },
-      {
-        "name": "Vite",
-        "icon": "vite",
-        "left": "23%",
-        "delay": 3.15
-      },
-      {
-        "name": "React Query",
-        "icon": "reactQuery",
-        "left": "33%",
-        "delay": 3.5
+        "name": "Node.js",
+        "icon": "nodejs",
+        "left": "35%",
+        "delay": 1.75
       }
     ]
   },
   "skills": {
-    "badge": "Think better with modern cloud systems",
-    "heading": "Making intelligent apps with modern technologies.",
-    "subheading": "Cloud, AI/ML, and product engineering.",
+    "badge": "Machine learning, cloud, and automation toolkit",
+    "heading": "Building intelligent applications with LLMs, cloud infrastructure, and full-stack product systems.",
+    "subheading": "Python, AWS, RAG, React, FastAPI, computer vision, and CI/CD automation.",
     "groups": [
       {
-        "title": "Frontend",
+        "title": "Machine Learning and AI",
         "items": [
           {
-            "name": "HTML",
-            "description": "Semantic page structure",
+            "name": "Python",
+            "description": "Model development, automation scripts, backend services, and data pipelines.",
             "level": "Expert",
             "projectSlugs": [
-              "ai-cloud-portfolio"
+              "peopledesk-company-policy-assistant",
+              "autoreviewbot",
+              "apple-leaf-disease-detection-system"
             ],
-            "image": "html.png",
+            "image": "python.svg",
             "width": 80,
             "height": 80
           },
           {
-            "name": "CSS",
-            "description": "Responsive layouts and styling",
-            "level": "Expert",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "css.png",
-            "width": 80,
-            "height": 80
-          },
-          {
-            "name": "JavaScript",
-            "description": "Interactive web experiences",
+            "name": "TensorFlow",
+            "description": "Deep learning model development and image classification workflows.",
             "level": "Pro",
             "projectSlugs": [
-              "ai-cloud-portfolio"
+              "apple-leaf-disease-detection-system"
             ],
-            "image": "js.png",
-            "width": 65,
-            "height": 65
+            "image": "tensorflow.svg",
+            "width": 80,
+            "height": 80
           },
           {
-            "name": "TypeScript",
-            "description": "Typed application development",
+            "name": "PyTorch",
+            "description": "Machine learning experimentation and model implementation.",
+            "level": "Pro",
+            "projectSlugs": [
+              "apple-leaf-disease-detection-system"
+            ],
+            "image": "pytorch.svg",
+            "width": 80,
+            "height": 80
+          },
+          {
+            "name": "Keras",
+            "description": "High-level neural network modeling for image classification.",
+            "level": "Pro",
+            "projectSlugs": [
+              "apple-leaf-disease-detection-system"
+            ],
+            "image": "tensorflow.svg",
+            "width": 80,
+            "height": 80
+          },
+          {
+            "name": "OpenCV",
+            "description": "Computer vision preprocessing and image enhancement workflows.",
+            "level": "Pro",
+            "projectSlugs": [
+              "apple-leaf-disease-detection-system"
+            ],
+            "image": "opencv.svg",
+            "width": 80,
+            "height": 80
+          },
+          {
+            "name": "scikit-learn",
+            "description": "Model evaluation, classical ML workflows, and data science utilities.",
             "level": "Intermediate",
             "projectSlugs": [
-              "ai-cloud-portfolio"
+              "apple-leaf-disease-detection-system"
             ],
-            "image": "ts.png",
-            "width": 80,
-            "height": 80
-          },
-          {
-            "name": "React",
-            "description": "Component-based frontend apps",
-            "level": "Pro",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "react.png",
-            "width": 80,
-            "height": 80
-          },
-          {
-            "name": "Next.js",
-            "description": "Full-stack React applications",
-            "level": "Intermediate",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "next.png",
-            "width": 80,
-            "height": 80
-          },
-          {
-            "name": "Tailwind CSS",
-            "description": "Utility-first UI styling",
-            "level": "Pro",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "tailwind.png",
+            "image": "python.svg",
             "width": 80,
             "height": 80
           }
@@ -227,59 +200,88 @@
         "title": "Cloud and Backend",
         "items": [
           {
-            "name": "Node.js",
-            "description": "Backend APIs and tooling",
-            "level": "Intermediate",
+            "name": "AWS",
+            "description": "EC2, S3, API Gateway, and IAM for robust cloud application deployment.",
+            "level": "Pro",
             "projectSlugs": [
-              "ai-cloud-portfolio"
+              "peopledesk-company-policy-assistant",
+              "autoreviewbot",
+              "apple-leaf-disease-detection-system"
             ],
-            "image": "node.png",
+            "image": "aws.svg",
             "width": 80,
             "height": 80
           },
           {
-            "name": "Firebase",
-            "description": "Auth, database, and hosting",
+            "name": "FastAPI",
+            "description": "Backend APIs for RAG systems, document workflows, and application services.",
+            "level": "Pro",
+            "projectSlugs": [
+              "peopledesk-company-policy-assistant"
+            ],
+            "image": "fastapi.svg",
+            "width": 80,
+            "height": 80
+          },
+          {
+            "name": "GitHub Actions",
+            "description": "Automated CI workflows for code review and quality enforcement.",
+            "level": "Pro",
+            "projectSlugs": [
+              "autoreviewbot"
+            ],
+            "image": "git.svg",
+            "width": 80,
+            "height": 80
+          },
+          {
+            "name": "Git",
+            "description": "Version control and collaborative engineering workflows.",
+            "level": "Pro",
+            "projectSlugs": [
+              "peopledesk-company-policy-assistant",
+              "autoreviewbot",
+              "apple-leaf-disease-detection-system"
+            ],
+            "image": "git.svg",
+            "width": 80,
+            "height": 80
+          }
+        ]
+      },
+      {
+        "title": "Frontend and Product",
+        "items": [
+          {
+            "name": "React",
+            "description": "Polished internal UIs and full-stack application interfaces.",
+            "level": "Pro",
+            "projectSlugs": [
+              "peopledesk-company-policy-assistant"
+            ],
+            "image": "react.png",
+            "width": 80,
+            "height": 80
+          },
+          {
+            "name": "JavaScript",
+            "description": "Interactive web application behavior and integration logic.",
+            "level": "Pro",
+            "projectSlugs": [
+              "peopledesk-company-policy-assistant"
+            ],
+            "image": "js.png",
+            "width": 65,
+            "height": 65
+          },
+          {
+            "name": "C++",
+            "description": "Core programming and data structures foundation.",
             "level": "Intermediate",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "firebase.png",
-            "width": 55,
-            "height": 55
-          },
-          {
-            "name": "PostgreSQL",
-            "description": "Relational database design",
-            "level": "Beginner",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "postgresql.png",
-            "width": 70,
-            "height": 70
-          },
-          {
-            "name": "MySQL",
-            "description": "SQL and structured data",
-            "level": "Beginner",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "mysql.png",
-            "width": 70,
-            "height": 70
-          },
-          {
-            "name": "Docker",
-            "description": "Containerized deployments",
-            "level": "Beginner",
-            "projectSlugs": [
-              "ai-cloud-portfolio"
-            ],
-            "image": "docker.png",
-            "width": 70,
-            "height": 70
+            "projectSlugs": [],
+            "image": "cpp.svg",
+            "width": 80,
+            "height": 80
           }
         ]
       }
@@ -287,110 +289,149 @@
   },
   "blogs": [
     {
-      "title": "Designing Cloud Systems For AI Workloads",
-      "excerpt": "How to think about storage, compute, monitoring, and cost when shipping AI/ML features into production.",
-      "date": "2026-08-07",
-      "slug": "cloud-systems-for-ai-workloads"
+      "title": "Building RAG Assistants for Internal Knowledge",
+      "excerpt": "How PeopleDesk uses document extraction, local embeddings, semantic search, and metadata-aware UI to answer company policy questions.",
+      "date": "2026-05-01",
+      "slug": "building-rag-assistants-for-internal-knowledge"
+    },
+    {
+      "title": "Automating PR Reviews with LLMs and GitHub Actions",
+      "excerpt": "Lessons from building AutoReviewBot, an automated GPT-4 review system for Java quality standards.",
+      "date": "2025-07-01",
+      "slug": "automating-pr-reviews-with-llms"
     }
   ],
   "projects": [
     {
-      "title": "AI Cloud Portfolio",
-      "slug": "ai-cloud-portfolio",
-      "description": "A space-themed portfolio with animated hero icons, dynamic content sections, and SEO-managed profile content.",
+      "title": "PeopleDesk - Company Policy Assistant",
+      "slug": "peopledesk-company-policy-assistant",
+      "description": "A full-stack RAG application built with React, FastAPI, and Ollama to answer employee policy questions using company documents.",
       "highlights": [
-        "Dynamic admin CMS",
-        "Animated hero and skill sections",
-        "SEO-ready portfolio content"
+        "Built document deletion, text extraction, local embeddings, and semantic search",
+        "Created a polished internal UI with search-depth customization and source metadata",
+        "Added document handling and operational status visibility"
       ],
       "image": "/projects/project-1.png",
+      "deploymentUrl": "",
+      "sourceCodeUrl": "https://github.com/Payoshnee/PeopleDesk_Company_Policy_Assistant.git"
+    },
+    {
+      "title": "AutoReviewBot - Automated PR Review System",
+      "slug": "autoreviewbot",
+      "description": "An automated GitHub PR review system using GPT-4 to enforce Java code quality standards and deliver inline review suggestions.",
+      "highlights": [
+        "Validated changed files against 10 custom Java standards",
+        "Integrated GPT-4 for actionable code suggestions and inline comments",
+        "Connected the workflow with GitHub Actions for automated quality checks"
+      ],
+      "image": "/projects/project-2.png",
+      "deploymentUrl": "",
+      "sourceCodeUrl": "https://github.com/Payoshnee/AutoReviewBot.git"
+    },
+    {
+      "title": "Apple Leaf Disease Detection System",
+      "slug": "apple-leaf-disease-detection-system",
+      "description": "A deep learning and web application system for real-time apple leaf disease diagnosis using EfficientNetB0 and CLAHE preprocessing.",
+      "highlights": [
+        "Classified apple leaf diseases with 98.2% accuracy",
+        "Deployed a real-time diagnosis web application improving monitoring capability by 40%",
+        "Validated practical performance through field trials with 96% detection rate"
+      ],
+      "image": "/projects/project-3.png",
       "deploymentUrl": "",
       "sourceCodeUrl": ""
     }
   ],
   "contact": {
     "heading": "Contact Me",
-    "subheading": "Open to placement opportunities, internships, and cloud or AI/ML projects.",
-    "email": "payoshnee.joshi@portfolio.dev",
-    "phone": "+91 00000 00000",
+    "subheading": "Open to machine learning, LLM, cloud, AI automation, and software engineering opportunities.",
+    "email": "payoshneejoshi@gmail.com",
+    "phone": "+91 70209 46669",
     "location": "India",
     "buttonLabel": "Send message"
   },
   "certifications": [
     {
-      "title": "AWS Cloud Foundations",
-      "issuer": "AWS Academy",
+      "title": "AWS Certified Solutions Architect - Associate",
+      "issuer": "AWS Training and Certification",
       "date": "2026",
       "credentialUrl": "",
-      "description": "Cloud fundamentals, compute, storage, networking, and security basics."
+      "description": "Validation No. c42f42a2ac8e4d8a8baa45529049b07d"
     },
     {
-      "title": "Machine Learning Basics",
-      "issuer": "Online Certification",
-      "date": "2026",
+      "title": "Applied Machine Learning in Python",
+      "issuer": "University of Michigan",
+      "date": "2025",
       "credentialUrl": "",
-      "description": "Core ML concepts, model training workflow, and evaluation fundamentals."
-    },
-    {
-      "title": "Aws cloude",
-      "issuer": "hms",
-      "date": "10/09/2004",
-      "credentialUrl": "hhd",
-      "description": "hdhd"
+      "description": "Applied machine learning concepts and Python-based ML workflows."
     }
   ],
   "experiences": [
     {
-      "role": "Cloud and AI/ML Learner",
-      "company": "Placement Portfolio",
-      "period": "2026",
-      "location": "India",
-      "description": "Building portfolio projects around cloud systems, AI/ML workflows, and production-ready web applications.",
+      "role": "Machine Learning Engineer Intern",
+      "company": "Ant Emerging Technologies",
+      "period": "July 2025 - February 2026",
+      "location": "Hyderabad, India",
+      "description": "Developed and deployed LLM-powered mental health application features, AWS cloud infrastructure, API integrations, and data ingestion workflows.",
       "highlights": [
-        "Created a dynamic portfolio CMS",
-        "Built animated hero and section navigation",
-        "Practiced cloud and AI/ML project documentation"
+        "Spearheaded LLM development for mental health apps with automated scheduling, health insights, and treatment suggestions",
+        "Managed AWS infrastructure using EC2, S3, API Gateway, and IAM for robust deployment",
+        "Integrated LLM-enabled APIs to reduce manual effort by 40% and improve patient interaction",
+        "Built a data ingestion pipeline for user feedback and iterative LLM response improvement"
       ]
     }
   ],
   "achievements": [
     {
-      "title": "Built a Dynamic Portfolio CMS",
-      "date": "2026",
-      "description": "Created a custom admin dashboard to manage portfolio content, projects, skills, SEO, and settings.",
+      "title": "Best Paper Presenter - ICDDA 2025",
+      "date": "2025",
+      "description": "Received Best Paper Presenter recognition for apple leaf disease detection research.",
       "link": ""
     },
     {
-      "title": "Cloud and AI/ML Portfolio Launch",
-      "date": "2026",
-      "description": "Designed a placement-ready portfolio with animated sections and project-based skill mapping.",
+      "title": "98.2% Apple Leaf Disease Classification Accuracy",
+      "date": "2025",
+      "description": "Built an EfficientNetB0 and CLAHE-based deep learning model for apple leaf disease classification.",
+      "link": ""
+    },
+    {
+      "title": "40% Manual Effort Reduction Through LLM APIs",
+      "date": "2025 - 2026",
+      "description": "Integrated LLM-enabled APIs during internship to streamline operational workflows and boost patient interaction.",
       "link": ""
     }
   ],
   "customSections": [
     {
-      "id": "experience",
-      "title": "Experience",
-      "navTitle": "Experience",
-      "enabled": false,
-      "body": "Set enabled to true to show this section and add a rocket-stage arrow."
+      "id": "education",
+      "title": "Education",
+      "navTitle": "Education",
+      "enabled": true,
+      "body": "B. Tech in Computer Science Engineering with Specialization in Cloud Computing and Automation, Vellore Institute of Technology. Expected graduation: 2027. CGPA: 9.03."
+    },
+    {
+      "id": "publications",
+      "title": "Publications",
+      "navTitle": "Publications",
+      "enabled": true,
+      "body": "Enhanced Apple Leaf Disease Classification Using EfficientNetB0 with Green Channel Extraction and CLAHE-Based Preprocessing. Published in Taylor & Francis, ISBN: 9781041272366. Recognized as Best Paper Presenter at ICDDA 2025."
     }
   ],
   "socials": [
     {
       "name": "GitHub",
       "icon": "github",
-      "link": "https://github.com/payoshnee-joshi"
+      "link": "https://github.com/Payoshnee"
     },
     {
       "name": "LinkedIn",
       "icon": "linkedin",
-      "link": "https://www.linkedin.com/in/payoshnee-joshi"
+      "link": "https://www.linkedin.com/in/payoshneejoshi"
     },
     {
       "name": "LeetCode",
       "icon": "leetcode",
-      "link": "https://leetcode.com/u/payoshnee-joshi"
+      "link": "https://leetcode.com"
     }
   ],
   "footer": {
@@ -401,17 +442,17 @@
         "links": [
           {
             "name": "GitHub",
-            "link": "https://github.com/payoshnee-joshi",
+            "link": "https://github.com/Payoshnee",
             "icon": "github"
           },
           {
             "name": "LinkedIn",
-            "link": "https://www.linkedin.com/in/payoshnee-joshi",
+            "link": "https://www.linkedin.com/in/payoshneejoshi",
             "icon": "linkedin"
           },
           {
             "name": "LeetCode",
-            "link": "https://leetcode.com/u/payoshnee-joshi",
+            "link": "https://leetcode.com",
             "icon": "leetcode"
           }
         ]
@@ -424,12 +465,12 @@
             "link": "#about-me"
           },
           {
-            "name": "Read blogs",
-            "link": "#blogs"
-          },
-          {
             "name": "View projects",
             "link": "#projects"
+          },
+          {
+            "name": "Read publications",
+            "link": "#publications"
           }
         ]
       }

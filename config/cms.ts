@@ -3,29 +3,43 @@ import type { IconType } from "react-icons";
 import { FaAws, FaGithub, FaReact } from "react-icons/fa";
 import { RxLinkedinLogo } from "react-icons/rx";
 import {
+  SiCplusplus,
   SiCss,
+  SiFastapi,
   SiFirebase,
+  SiGit,
   SiJavascript,
   SiLeetcode,
   SiNextdotjs,
   SiNodedotjs,
+  SiOpencv,
+  SiPython,
+  SiPytorch,
   SiReactquery,
+  SiTensorflow,
   SiTypescript,
   SiVite,
 } from "react-icons/si";
 
 export const iconRegistry = {
   aws: FaAws,
+  cpp: SiCplusplus,
   css: SiCss,
+  fastapi: SiFastapi,
   firebase: SiFirebase,
+  git: SiGit,
   github: FaGithub,
   javascript: SiJavascript,
   leetcode: SiLeetcode,
   linkedin: RxLinkedinLogo,
   nextjs: SiNextdotjs,
   nodejs: SiNodedotjs,
+  opencv: SiOpencv,
+  python: SiPython,
+  pytorch: SiPytorch,
   react: FaReact,
   reactQuery: SiReactquery,
+  tensorflow: SiTensorflow,
   typescript: SiTypescript,
   vite: SiVite,
 } satisfies Record<string, IconType>;
@@ -60,9 +74,9 @@ type FooterLink = {
 
 export const cms = {
   seo: {
-    title: "Payoshnee Joshi | Cloud and AI/ML Engineer",
+    title: "Payoshnee Joshi | Machine Learning Engineer",
     description:
-      "Portfolio of Payoshnee Joshi, a Cloud and AI/ML Engineer building reliable cloud systems, intelligent applications, and production-ready machine learning solutions.",
+      "Portfolio of Payoshnee Joshi, a Machine Learning Engineer specializing in LLM applications, AWS cloud deployment, RAG systems, computer vision, and automation.",
     keywords: [
       "Payoshnee Joshi",
       "Cloud Engineer",
@@ -84,10 +98,10 @@ export const cms = {
     { id: "projects", title: "Projects", enabled: true },
   ] satisfies NavSection[],
   hero: {
-    badge: "Cloud and AI/ML Portfolio",
+    badge: "Machine Learning Engineer Portfolio",
     titlePrefix: "Hi my name is",
     titleHighlight: "Payoshnee Joshi",
-    subtitle: "Cloud and AI/ML Engineer.",
+    subtitle: "Machine Learning Engineer.",
     cta: {
       label: "Know more about me",
       href: "#blogs",
@@ -208,9 +222,9 @@ export const cms = {
     body: string;
   }>,
   socials: [
-    { name: "GitHub", icon: "github", link: "https://github.com/payoshnee-joshi" },
-    { name: "LinkedIn", icon: "linkedin", link: "https://www.linkedin.com/in/payoshnee-joshi" },
-    { name: "LeetCode", icon: "leetcode", link: "https://leetcode.com/u/payoshnee-joshi" },
+    { name: "GitHub", icon: "github", link: "https://github.com/Payoshnee" },
+    { name: "LinkedIn", icon: "linkedin", link: "https://www.linkedin.com/in/payoshneejoshi" },
+    { name: "LeetCode", icon: "leetcode", link: "https://leetcode.com" },
   ] satisfies Array<{ name: string; icon: IconKey; link: string }>,
   footer: {
     copyrightName: "Payoshnee Joshi",
@@ -218,9 +232,9 @@ export const cms = {
       {
         title: "Social Media",
         links: [
-          { name: "GitHub", link: "https://github.com/payoshnee-joshi", icon: "github" },
-          { name: "LinkedIn", link: "https://www.linkedin.com/in/payoshnee-joshi", icon: "linkedin" },
-          { name: "LeetCode", link: "https://leetcode.com/u/payoshnee-joshi", icon: "leetcode" },
+          { name: "GitHub", link: "https://github.com/Payoshnee", icon: "github" },
+          { name: "LinkedIn", link: "https://www.linkedin.com/in/payoshneejoshi", icon: "linkedin" },
+          { name: "LeetCode", link: "https://leetcode.com", icon: "leetcode" },
         ] satisfies FooterLink[],
       },
       {
