@@ -3,9 +3,11 @@ import { Blogs } from "@/components/main/blogs";
 import { Certifications } from "@/components/main/certifications";
 import { Contact } from "@/components/main/contact";
 import { CustomSections } from "@/components/main/custom-sections";
+import { Education } from "@/components/main/education";
 import { Experience } from "@/components/main/experience";
 import { Hero } from "@/components/main/hero";
 import { Projects } from "@/components/main/projects";
+import { Publications } from "@/components/main/publications";
 import { Skills } from "@/components/main/skills";
 import { readCms } from "@/lib/cms-store";
 
@@ -24,6 +26,8 @@ export default async function Home() {
         <Achievements cms={cms} />
         <Blogs cms={cms} />
         <Projects cms={cms} />
+        <Education cms={cms} />
+        <Publications cms={cms} />
         <Contact cms={cms} />
         <CustomSections cms={cms} />
       </div>

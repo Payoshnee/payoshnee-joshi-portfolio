@@ -83,7 +83,7 @@ export const Navbar = ({ cms }: NavbarProps) => {
                   ref={(element) => {
                     itemRefs.current[link.id] = element;
                   }}
-                  key={link.title}
+                  key={link.id}
                   href={`#${link.id}`}
                   className={[
                     "relative flex h-11 shrink-0 items-center justify-center px-6 text-sm font-semibold transition",
@@ -141,7 +141,7 @@ export const Navbar = ({ cms }: NavbarProps) => {
 
               return (
                 <Link
-                  key={link.title}
+                key={link.id}
                   href={`#${link.id}`}
                   className={[
                     "min-w-[170px] px-8 py-3 text-center font-semibold transition",

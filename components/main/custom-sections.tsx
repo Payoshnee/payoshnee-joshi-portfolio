@@ -5,7 +5,10 @@ type CustomSectionsProps = {
 };
 
 export const CustomSections = ({ cms }: CustomSectionsProps) => {
-  const enabledSections = cms.customSections.filter((section) => section.enabled);
+  const reservedSectionIds = new Set(["education", "publications"]);
+  const enabledSections = cms.customSections.filter(
+    (section) => section.enabled && !reservedSectionIds.has(section.id)
+  );
 
   if (enabledSections.length === 0) {
     return null;

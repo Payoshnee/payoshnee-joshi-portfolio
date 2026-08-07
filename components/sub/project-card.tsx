@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
+import { iconRegistry, type IconKey } from "@/config";
+
 type ProjectSkill = {
   name: string;
   image: string;
@@ -26,6 +28,20 @@ type ProjectCardProps = {
 };
 
 const usageCells = Array.from({ length: 10 }, (_, index) => index + 1);
+const skillIconKeys: Record<string, IconKey> = {
+  aws: "aws",
+  "c++": "cpp",
+  fastapi: "fastapi",
+  git: "git",
+  "github actions": "github",
+  javascript: "javascript",
+  opencv: "opencv",
+  python: "python",
+  pytorch: "pytorch",
+  react: "react",
+  tensorflow: "tensorflow",
+  typescript: "typescript",
+};
 
 export const ProjectCard = ({
   src,
@@ -196,6 +212,8 @@ export const ProjectCard = ({
                           ? skill.image
                           : `/skills/${skill.image}`;
                         const filledCells = Math.ceil(skill.percent / 10);
+                        const iconKey = skillIconKeys[skill.name.toLowerCase()];
+                        const Icon = iconKey ? iconRegistry[iconKey] : null;
 
                         return (
                           <div
@@ -203,13 +221,20 @@ export const ProjectCard = ({
                             className="grid grid-cols-[190px_1fr_70px] items-center gap-4 rounded-md border border-white/10 bg-[#03001499] p-3"
                           >
                             <div className="flex items-center gap-3">
-                              <Image
-                                src={skillImage}
-                                width={skill.width}
-                                height={skill.height}
-                                alt={skill.name}
-                                className="h-10 w-10 object-contain"
-                              />
+                              {Icon ? (
+                                <Icon
+                                  aria-label={skill.name}
+                                  className="h-10 w-10 shrink-0 text-white"
+                                />
+                              ) : (
+                                <Image
+                                  src={skillImage}
+                                  width={skill.width}
+                                  height={skill.height}
+                                  alt={skill.name}
+                                  className="h-10 w-10 object-contain"
+                                />
+                              )}
                               <div className="min-w-0">
                                 <p className="truncate font-semibold text-white">
                                   {skill.name}

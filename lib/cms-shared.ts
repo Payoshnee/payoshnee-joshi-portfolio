@@ -97,7 +97,7 @@ export type CmsData = {
 };
 
 export function getEnabledNavSections(data: CmsData) {
-  return [
+  const sections = [
     ...data.navSections.filter((section) => section.enabled),
     ...data.customSections
       .filter((section) => section.enabled)
@@ -107,4 +107,9 @@ export function getEnabledNavSections(data: CmsData) {
         enabled: section.enabled,
       })),
   ];
+
+  return sections.filter(
+    (section, index, list) =>
+      list.findIndex((item) => item.id === section.id) === index
+  );
 }

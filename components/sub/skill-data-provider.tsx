@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { iconRegistry, type IconKey } from "@/config";
 import { useInView } from "react-intersection-observer";
 
 type SkillDataProviderProps = {
@@ -34,6 +35,21 @@ const levelStyles = {
     "border-emerald-300 bg-emerald-300/[0.24] shadow-emerald-500/30",
 };
 
+const skillIconKeys: Record<string, IconKey> = {
+  aws: "aws",
+  "c++": "cpp",
+  fastapi: "fastapi",
+  git: "git",
+  "github actions": "github",
+  javascript: "javascript",
+  opencv: "opencv",
+  python: "python",
+  pytorch: "pytorch",
+  react: "react",
+  tensorflow: "tensorflow",
+  typescript: "typescript",
+};
+
 export const SkillDataProvider = ({
   src,
   name,
@@ -61,6 +77,8 @@ export const SkillDataProvider = ({
   );
   const imageSrc = src.startsWith("/") ? src : `/skills/${src}`;
   const isGraphView = view === "graph";
+  const iconKey = skillIconKeys[name.toLowerCase()];
+  const Icon = iconKey ? iconRegistry[iconKey] : null;
 
   return (
     <motion.div
@@ -88,17 +106,28 @@ export const SkillDataProvider = ({
         }
         whileHover={isGraphView ? { scale: 1.12, y: -6 } : { scale: 1.35, y: -12 }}
       >
-        <Image
-          src={imageSrc}
-          width={width}
-          height={height}
-          alt={name}
-          className={
-            isGraphView
-              ? "h-12 w-12 select-none object-contain"
-              : "select-none"
-          }
-        />
+        {Icon ? (
+          <Icon
+            aria-label={name}
+            className={
+              isGraphView
+                ? "h-12 w-12 select-none text-white"
+                : "h-16 w-16 select-none text-white"
+            }
+          />
+        ) : (
+          <Image
+            src={imageSrc}
+            width={width}
+            height={height}
+            alt={name}
+            className={
+              isGraphView
+                ? "h-12 w-12 select-none object-contain"
+                : "select-none"
+            }
+          />
+        )}
         {isGraphView && (
           <div className="w-full text-center">
             <p className="truncate text-sm font-semibold text-white">{name}</p>
